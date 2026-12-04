@@ -1,0 +1,22 @@
+# No publicar firmware, recursos propietarios, claves o capturas
+*.ufw
+*.bin
+*.apk
+*.so
+*.pcap
+*.pcapng
+*.keylog
+*.log
+*.pem
+*.key
+.env
+.env.*
+*secret*
+*token*
+backups/
+captures/
+apk/
+firmware/original/
+firmware/patched/
+firmware/unpacked/
+target/

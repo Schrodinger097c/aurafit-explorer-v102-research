@@ -1,0 +1,71 @@
+{
+  "note": "Hashes calculados sobre adjuntos disponibles; no incluyen los archivos. No constituyen validación del origen OEM.",
+  "files": [
+    {
+      "file": "base.apk",
+      "bytes": 244934104,
+      "sha256": "decd7e0c787923dfa3d5047f90bcc7feacef7dce0d50e60848a25a1b0d71819c",
+      "published": false
+    },
+    {
+      "file": "btsnoop_hci_20261201_055501.log",
+      "bytes": 861813,
+      "sha256": "bdb9e38f60958a5a64dffe1a733162573f703d7d815e7660eff1ae429e7f7b75",
+      "published": false
+    },
+    {
+      "file": "btsnoop_hci_20261201_091240.log",
+      "bytes": 1486109,
+      "sha256": "5aff562dc5764450bc600e6c3e562f41df2a6ed34a08a25de6e6a26050db27fb",
+      "published": false
+    },
+    {
+      "file": "dial-sender-v0.8.2.apk",
+      "bytes": 107596429,
+      "sha256": "dbec2338403a48f82dd77dc09c28f2df0761a0067c8a34bcd927832dcc074d03",
+      "published": false
+    },
+    {
+      "file": "explorer-v102-diagnostico.txt",
+      "bytes": 1930,
+      "sha256": "4e8731af1ff52183d3962a45c6c0955810c8b417b6db735c186f279021518c22",
+      "published": false
+    },
+    {
+      "file": "explorer-v102-v10-gps.txt",
+      "bytes": 1130,
+      "sha256": "87ffd8981d7786076e24211583cdc0cab6ad8ce4904a41f96e33dca967b6cbe6",
+      "published": false
+    },
+    {
+      "file": "explorer-v102-v6-capacidades.txt",
+      "bytes": 1591,
+      "sha256": "de35d50aa449787565970c08a6780abffe4f43c50fb6a5f71de2404e5f585b07",
+      "published": false
+    },
+    {
+      "file": "explorer-v102-v7-sma.txt",
+      "bytes": 1097,
+      "sha256": "5eefca85428ea9fd194f290af933c485cf040d67e1e868bcb92452ac62b3b22f",
+      "published": false
+    },
+    {
+      "file": "explorer-v102-v8-sma.txt",
+      "bytes": 2059,
+      "sha256": "ecc4485902e79194ceef79eb838ee35058c82f594a2fcc8c53645e320dfd8407",
+      "published": false
+    },
+    {
+      "file": "explorer-v102-v9-sma.txt",
+      "bytes": 2497,
+      "sha256": "6f8d0df71ac197be1135fcd9a90b6e746ea771edb0b271e4b3a19f52b87319c1",
+      "published": false
+    },
+    {
+      "file": "split_config.arm64_v8a.apk",
+      "bytes": 32424106,
+      "sha256": "a7f4d3b17d6ff275e6fb6c425a7f8872e0655c356206b7288886b75097903864",
+      "published": false
+    }
+  ]
+}
